@@ -7,7 +7,9 @@
     "postinstall": "./bin/copy-assets-to-public.sh",
     "start": "node ./server.js",
     "start:dev": "concurrently --kill-others -p {name} -n \"[ SERVER ]\",\"[ SYNC ]\" -c black.bgGreen,black.bgMagenta \"npm run start\" \"node ./sync.js\"",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "companion": "node companion-server.js",
+    "test:companion": "node --test test/companion.test.js"
   },
   "repository": {
     "type": "git",

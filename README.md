@@ -1,5 +1,7 @@
 # Red Dead Redemption 2 Map
 
+**Personal companion branch:** [Field Journal — setup and features](COMPANION.md). Run `node companion-server.js` with Node.js 24 LTS; the original application remains available below.
+
 A dynamic map for Red Dead Redemption 2 that allows a user to place custom 
 markers with descriptions.
 

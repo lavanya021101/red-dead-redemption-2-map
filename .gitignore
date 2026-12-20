@@ -9,3 +9,6 @@ markers.json
 .ignore
 node_modules
 public/css/images
+
+# Personal companion database and SQLite sidecars
+personal-data/
